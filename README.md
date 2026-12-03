@@ -18,7 +18,6 @@
 > an app that runs AI on your own phone, a pet that lives on your screen.*
 
 - 🌱 Currently: shipping **cocoLM** and growing **DoodleDash**
-- 🎯 Goal: **GSoC 2027**
 - 💬 Ask me about: TypeScript, Rust, Android, Discord bots, open source
 
 ---

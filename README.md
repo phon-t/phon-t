@@ -2,7 +2,7 @@
 
 # Hi, I'm Phon 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=6C5CE7&center=true&vCenter=true&width=600&lines=I+turn+ideas+into+things+people+can+use;Games%2C+apps%2C+bots+%26+open-source+fixes;GSoC+2027+aspirant)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=6C5CE7&center=true&vCenter=true&width=600&lines=I+turn+ideas+into+things+people+can+use;Games%2C+apps%2C+bots+%26+open-source+fixes)](https://git.io/typing-svg)
 
 [![Website](https://img.shields.io/badge/doodledash.fun-play%20now-6C5CE7?style=flat-square)](https://doodledash.fun)
 [![X](https://img.shields.io/badge/X-%40phon__t7-000000?style=flat-square&logo=x)](https://x.com/phon_t7)

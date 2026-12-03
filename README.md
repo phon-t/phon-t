@@ -16,6 +16,10 @@
 
 <br />
 
+<p align="center">
+  <img src="./assets/scan-rail.svg" alt="" width="100%" />
+</p>
+
 ### `/// 01 — SPECIMENS`
 
 <p align="center">
@@ -32,7 +36,15 @@
 
 <br />
 
-### `/// 02 — OPEN SOURCE FIXES`
+### `/// 02 — CONTRIBUTION MATRIX`
+
+<p align="center">
+  <img src="./assets/contrib-eyes.svg" alt="Animated contribution matrix blended over dithered eyes" width="100%" />
+</p>
+
+<br />
+
+### `/// 03 — OPEN SOURCE FIXES`
 
 > *Contributing fixes to the tools I reach for every day.*
 

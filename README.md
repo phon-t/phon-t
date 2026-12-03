@@ -1,39 +1,39 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/hero-dark.svg&quot; /&gt;
-  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/hero-light.svg&quot; /&gt;
-  &lt;img alt=&quot;Phon — Turning ideas into things people can use&quot; src=&quot;./assets/hero-dark.svg&quot; width=&quot;100%&quot; /&gt;
-&lt;/picture&gt;
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Phon — Turning ideas into things people can use" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
-&lt;br /&gt;
+<br />
 
-&lt;sub&gt;
-  &lt;a href=&quot;https://doodledash.fun&quot;&gt;&lt;b&gt;doodledash.fun&lt;/b&gt;&lt;/a&gt;
-  &amp;nbsp;&amp;nbsp;&amp;middot;&amp;nbsp;&amp;nbsp;
-  &lt;a href=&quot;https://x.com/phon_t7&quot;&gt;&lt;b&gt;x / @phon_t7&lt;/b&gt;&lt;/a&gt;
-  &amp;nbsp;&amp;nbsp;&amp;middot;&amp;nbsp;&amp;nbsp;
-  &lt;a href=&quot;https://github.com/phon-t&quot;&gt;&lt;b&gt;github / phon-t&lt;/b&gt;&lt;/a&gt;
-&lt;/sub&gt;
+<sub>
+  <a href="https://doodledash.fun"><b>doodledash.fun</b></a>
+  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://x.com/phon_t7"><b>x / @phon_t7</b></a>
+  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
+  <a href="https://github.com/phon-t"><b>github / phon-t</b></a>
+</sub>
 
-&lt;/div&gt;
+</div>
 
-&lt;br /&gt;
+<br />
 
 > *I like building things that feel alive — a game you can lose an evening to, an app that runs AI on your own phone, a pet that lives on your screen.*
 
-**Currently** &nbsp;—&nbsp; Shipping **cocoLM** and growing **[DoodleDash](https://doodledash.fun)**.&lt;br /&gt;
+**Currently** &nbsp;—&nbsp; Shipping **cocoLM** and growing **[DoodleDash](https://doodledash.fun)**.<br />
 **Ask me about** &nbsp;—&nbsp; TypeScript, Rust, Android, Discord bots, and open source.
 
-&lt;br /&gt;
+<br />
 
-&lt;div align=&quot;center&quot;&gt;
-&lt;picture&gt;
-  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/divider-dark.svg&quot; /&gt;
-  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/divider-light.svg&quot; /&gt;
-  &lt;img alt=&quot;&quot; src=&quot;./assets/divider-dark.svg&quot; width=&quot;100%&quot; /&gt;
-&lt;/picture&gt;
-&lt;/div&gt;
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img alt="" src="./assets/divider-dark.svg" width="100%" />
+</picture>
+</div>
 
 ### `01` &nbsp; Selected Works
 
@@ -45,23 +45,23 @@
 | `04` | **[CocoBar](https://github.com/phon-t/CocoBar)** | `desktop` | A digital pet companion that lives on your screen |
 | `05` | **[pr-ready](https://github.com/phon-t/pr-ready)** | `devtool` | A plugin that checks whether a repo is ready for a pull request |
 
-&lt;br /&gt;
+<br />
 
 ### `02` &nbsp; Open Source
 
 *Practical fixes contributed to the tools I use every day.*
 
-&lt;p&gt;
-  &lt;a href=&quot;https://github.com/morluto/rea&quot;&gt;morluto/rea&lt;/a&gt; &amp;nbsp;&amp;middot;&amp;nbsp;
-  &lt;a href=&quot;https://github.com/prettier/prettier&quot;&gt;prettier/prettier&lt;/a&gt; &amp;nbsp;&amp;middot;&amp;nbsp;
-  &lt;a href=&quot;https://github.com/nousresearch/hermes-agent&quot;&gt;nousresearch/hermes-agent&lt;/a&gt; &amp;nbsp;&amp;middot;&amp;nbsp;
-  &lt;a href=&quot;https://github.com/pingdotgg/t3code&quot;&gt;pingdotgg/t3code&lt;/a&gt; &amp;nbsp;&amp;middot;&amp;nbsp;
-  &lt;a href=&quot;https://github.com/anomalyco/opencode&quot;&gt;anomalyco/opencode&lt;/a&gt; &amp;nbsp;&amp;middot;&amp;nbsp;
-  &lt;a href=&quot;https://github.com/heygen-com/hyperframes&quot;&gt;heygen-com/hyperframes&lt;/a&gt; &amp;nbsp;&amp;middot;&amp;nbsp;
-  &lt;a href=&quot;https://github.com/google-gemini/gemini-cli&quot;&gt;google-gemini/gemini-cli&lt;/a&gt;
-&lt;/p&gt;
+<p>
+  <a href="https://github.com/morluto/rea">morluto/rea</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/prettier/prettier">prettier/prettier</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a>
+</p>
 
-&lt;br /&gt;
+<br />
 
 ### `03` &nbsp; Craft & Stack
 
@@ -70,16 +70,16 @@
 | **Languages** | `TypeScript` &nbsp; `Rust` &nbsp; `Python` &nbsp; `Java` |
 | **Platforms & Runtimes** | `Android` &nbsp; `Bun` &nbsp; `Node.js` |
 
-&lt;br /&gt;
+<br />
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-&lt;a href=&quot;https://x.com/phon_t7&quot;&gt;
-  &lt;picture&gt;
-    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/footer-dark.svg&quot; /&gt;
-    &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/footer-light.svg&quot; /&gt;
-    &lt;img alt=&quot;Have an idea, a bug, or a project to build together? My DMs are open.&quot; src=&quot;./assets/footer-dark.svg&quot; width=&quot;100%&quot; /&gt;
-  &lt;/picture&gt;
-&lt;/a&gt;
+<a href="https://x.com/phon_t7">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="Have an idea, a bug, or a project to build together? My DMs are open." src="./assets/footer-dark.svg" width="100%" />
+  </picture>
+</a>
 
-&lt;/div&gt;
+</div>

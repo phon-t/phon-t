@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 88" width="880" height="88" role="img" aria-label="Have an idea, a bug, or a project to build together? My DMs are open.">
+  <rect x="0.5" y="0.5" width="879" height="87" rx="10" fill="#0F131A" stroke="#242B38" stroke-width="1"/>
+  <g stroke="#C9A56B" stroke-width="0.8" opacity="0.65">
+    <path d="M 18 22 L 18 14 L 26 14" fill="none"/>
+    <path d="M 862 22 L 862 14 L 854 14" fill="none"/>
+    <path d="M 18 66 L 18 74 L 26 74" fill="none"/>
+    <path d="M 862 66 L 862 74 L 854 74" fill="none"/>
+  </g>
+  <text x="440" y="38" text-anchor="middle" font-family="Georgia, 'Times New Roman', 'Noto Serif', serif" font-size="16" font-style="italic" fill="#EDE8DF">
+    Have an idea, a bug, or a project to build together? My DMs are open.
+  </text>
+  <text x="440" y="62" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="10" letter-spacing="2.4" fill="#948E84">
+    X / @PHON_T7   ·   DOODLEDASH.FUN   ·   GITHUB / PHON-T
+  </text>
+</svg>

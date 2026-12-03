@@ -1,70 +1,85 @@
-<div align="center">
+&lt;div align=&quot;center&quot;&gt;
 
-# Hi, I'm Phon 👋
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/hero-dark.svg&quot; /&gt;
+  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/hero-light.svg&quot; /&gt;
+  &lt;img alt=&quot;Phon — Turning ideas into things people can use&quot; src=&quot;./assets/hero-dark.svg&quot; width=&quot;100%&quot; /&gt;
+&lt;/picture&gt;
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=6C5CE7&center=true&vCenter=true&width=600&lines=I+turn+ideas+into+things+people+can+use;Games%2C+apps%2C+bots+%26+open-source+fixes)](https://git.io/typing-svg)
+&lt;br /&gt;
 
-[![Website](https://img.shields.io/badge/doodledash.fun-play%20now-6C5CE7?style=flat-square)](https://doodledash.fun)
-[![X](https://img.shields.io/badge/X-%40phon__t7-000000?style=flat-square&logo=x)](https://x.com/phon_t7)
-[![GitHub](https://img.shields.io/badge/GitHub-phon--t-181717?style=flat-square&logo=github)](https://github.com/phon-t)
+&lt;sub&gt;
+  &lt;a href=&quot;https://doodledash.fun&quot;&gt;&lt;b&gt;doodledash.fun&lt;/b&gt;&lt;/a&gt;
+  &amp;nbsp;&amp;nbsp;&amp;middot;&amp;nbsp;&amp;nbsp;
+  &lt;a href=&quot;https://x.com/phon_t7&quot;&gt;&lt;b&gt;x / @phon_t7&lt;/b&gt;&lt;/a&gt;
+  &amp;nbsp;&amp;nbsp;&amp;middot;&amp;nbsp;&amp;nbsp;
+  &lt;a href=&quot;https://github.com/phon-t&quot;&gt;&lt;b&gt;github / phon-t&lt;/b&gt;&lt;/a&gt;
+&lt;/sub&gt;
 
-</div>
+&lt;/div&gt;
 
----
+&lt;br /&gt;
 
-### ✨ About me
+> *I like building things that feel alive — a game you can lose an evening to, an app that runs AI on your own phone, a pet that lives on your screen.*
 
-> *I like building things that feel alive — a game you can lose an evening to,
-> an app that runs AI on your own phone, a pet that lives on your screen.*
+**Currently** &nbsp;—&nbsp; Shipping **cocoLM** and growing **[DoodleDash](https://doodledash.fun)**.&lt;br /&gt;
+**Ask me about** &nbsp;—&nbsp; TypeScript, Rust, Android, Discord bots, and open source.
 
-- 🌱 Currently: shipping **cocoLM** and growing **DoodleDash**
-- 💬 Ask me about: TypeScript, Rust, Android, Discord bots, open source
+&lt;br /&gt;
 
----
+&lt;div align=&quot;center&quot;&gt;
+&lt;picture&gt;
+  &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/divider-dark.svg&quot; /&gt;
+  &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/divider-light.svg&quot; /&gt;
+  &lt;img alt=&quot;&quot; src=&quot;./assets/divider-dark.svg&quot; width=&quot;100%&quot; /&gt;
+&lt;/picture&gt;
+&lt;/div&gt;
 
-### 🚀 What I'm building
+### `01` &nbsp; Selected Works
 
-| | Project | |
-|---|---|---|
-| 🎮 | **[DoodleDash](https://doodledash.fun)** | A doodle-style multiplayer game you can play in the browser |
-| 📱 | **cocoLM** | A local-models Android app — run AI models on your phone, offline |
-| 🤖 | **Circuit-Bot** | A Discord bot with handy tools for your server |
-| 🐾 | **[CocoBar](https://github.com/phon-t/CocoBar)** | A digital pet companion that lives on your screen |
-| ✅ | **[pr-ready](https://github.com/phon-t/pr-ready)** | A plugin that checks whether a repo is ready for a pull request |
+| No. | Project | Domain | Summary |
+| :--- | :--- | :--- | :--- |
+| `01` | **[DoodleDash](https://doodledash.fun)** | `web game` | A doodle-style multiplayer game you can play in the browser |
+| `02` | **cocoLM** | `android · ai` | A local-models Android app — run AI models on your phone, offline |
+| `03` | **Circuit-Bot** | `discord` | A Discord bot with handy tools for your server |
+| `04` | **[CocoBar](https://github.com/phon-t/CocoBar)** | `desktop` | A digital pet companion that lives on your screen |
+| `05` | **[pr-ready](https://github.com/phon-t/pr-ready)** | `devtool` | A plugin that checks whether a repo is ready for a pull request |
 
-### 🌍 Open source
+&lt;br /&gt;
 
-I contribute fixes to the tools I use every day:
+### `02` &nbsp; Open Source
 
-- [morluto/rea](https://github.com/morluto/rea) · [prettier/prettier](https://github.com/prettier/prettier) · [nousresearch/hermes-agent](https://github.com/nousresearch/hermes-agent)
-- [pingdotgg/t3code](https://github.com/pingdotgg/t3code) · [anomalyco/opencode](https://github.com/anomalyco/opencode) · [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · [google-gemini/gemini-cli](https://github.com/google-gemini/gemini-cli)
+*Practical fixes contributed to the tools I use every day.*
 
-### 🛠️ Stack
+&lt;p&gt;
+  &lt;a href=&quot;https://github.com/morluto/rea&quot;&gt;morluto/rea&lt;/a&gt; &amp;nbsp;&amp;middot;&amp;nbsp;
+  &lt;a href=&quot;https://github.com/prettier/prettier&quot;&gt;prettier/prettier&lt;/a&gt; &amp;nbsp;&amp;middot;&amp;nbsp;
+  &lt;a href=&quot;https://github.com/nousresearch/hermes-agent&quot;&gt;nousresearch/hermes-agent&lt;/a&gt; &amp;nbsp;&amp;middot;&amp;nbsp;
+  &lt;a href=&quot;https://github.com/pingdotgg/t3code&quot;&gt;pingdotgg/t3code&lt;/a&gt; &amp;nbsp;&amp;middot;&amp;nbsp;
+  &lt;a href=&quot;https://github.com/anomalyco/opencode&quot;&gt;anomalyco/opencode&lt;/a&gt; &amp;nbsp;&amp;middot;&amp;nbsp;
+  &lt;a href=&quot;https://github.com/heygen-com/hyperframes&quot;&gt;heygen-com/hyperframes&lt;/a&gt; &amp;nbsp;&amp;middot;&amp;nbsp;
+  &lt;a href=&quot;https://github.com/google-gemini/gemini-cli&quot;&gt;google-gemini/gemini-cli&lt;/a&gt;
+&lt;/p&gt;
 
-<div align="center">
+&lt;br /&gt;
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+### `03` &nbsp; Craft & Stack
 
-</div>
+| Focus | Technologies |
+| :--- | :--- |
+| **Languages** | `TypeScript` &nbsp; `Rust` &nbsp; `Python` &nbsp; `Java` |
+| **Platforms & Runtimes** | `Android` &nbsp; `Bun` &nbsp; `Node.js` |
 
-### 🔥 GitHub streak
+&lt;br /&gt;
 
-<div align="center">
+&lt;div align=&quot;center&quot;&gt;
 
-![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=phon-t&theme=tokyonight&hide_border=true)
+&lt;a href=&quot;https://x.com/phon_t7&quot;&gt;
+  &lt;picture&gt;
+    &lt;source media=&quot;(prefers-color-scheme: dark)&quot; srcset=&quot;./assets/footer-dark.svg&quot; /&gt;
+    &lt;source media=&quot;(prefers-color-scheme: light)&quot; srcset=&quot;./assets/footer-light.svg&quot; /&gt;
+    &lt;img alt=&quot;Have an idea, a bug, or a project to build together? My DMs are open.&quot; src=&quot;./assets/footer-dark.svg&quot; width=&quot;100%&quot; /&gt;
+  &lt;/picture&gt;
+&lt;/a&gt;
 
-</div>
-
----
-
-<div align="center">
-
-*Have an idea, a bug, or a project to build together? My DMs are open.* 💬
-
-</div>
+&lt;/div&gt;

@@ -1,12 +1,12 @@
 <div align="center">
 
-![Phon](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Phon&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Builder%20·%20Dreamer%20·%20Open-source%20contributor&descAlignY=55&descAlign=50)
+# Hi, I'm Phon 👋
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=800&color=6C5CE7&center=true&vCenter=true&width=600&lines=I+turn+ideas+into+things+people+can+use;Games%2C+apps%2C+bots+%26+open-source+fixes;GSoC+2027+aspirant)](https://git.io/typing-svg)
 
-[![Website](https://img.shields.io/badge/doodledash.fun-play%20now-6C5CE7?style=for-the-badge)](https://doodledash.fun)
-[![X](https://img.shields.io/badge/X-%40phon__t7-000000?style=for-the-badge&logo=x)](https://x.com/phon_t7)
-[![GitHub](https://img.shields.io/badge/GitHub-phon--t-181717?style=for-the-badge&logo=github)](https://github.com/phon-t)
+[![Website](https://img.shields.io/badge/doodledash.fun-play%20now-6C5CE7?style=flat-square)](https://doodledash.fun)
+[![X](https://img.shields.io/badge/X-%40phon__t7-000000?style=flat-square&logo=x)](https://x.com/phon_t7)
+[![GitHub](https://img.shields.io/badge/GitHub-phon--t-181717?style=flat-square&logo=github)](https://github.com/phon-t)
 
 </div>
 
@@ -54,12 +54,10 @@ I contribute fixes to the tools I use every day:
 
 </div>
 
-### 📊 GitHub stats
+### 🔥 GitHub streak
 
 <div align="center">
 
-![Phon's GitHub stats](https://github-readme-stats.vercel.app/api?username=phon-t&show_icons=true&theme=tokyonight&hide_border=true)
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=phon-t&layout=compact&theme=tokyonight&hide_border=true)
 ![GitHub streak](https://github-readme-streak-stats.herokuapp.com/?user=phon-t&theme=tokyonight&hide_border=true)
 
 </div>
@@ -69,7 +67,5 @@ I contribute fixes to the tools I use every day:
 <div align="center">
 
 *Have an idea, a bug, or a project to build together? My DMs are open.* 💬
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer)
 
 </div>

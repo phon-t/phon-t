@@ -27,7 +27,7 @@
   <img src="./assets/card-cocolm.svg" alt="cocoLM" width="49%" />
 </p>
 <p align="center">
-  <img src="./assets/card-circuitbot.svg" alt="Circuit-Bot" width="49%" />
+  <a href="https://circuit-bot.onrender.com/"><img src="./assets/card-circuitbot.svg" alt="Circuit-Bot" width="49%" /></a>
   <a href="https://github.com/phon-t/CocoBar"><img src="./assets/card-cocobar.svg" alt="CocoBar" width="49%" /></a>
 </p>
 <p align="center">

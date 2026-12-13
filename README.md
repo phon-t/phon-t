@@ -49,12 +49,10 @@
 > *Contributing fixes to the tools I reach for every day.*
 
 <code><a href="https://github.com/morluto/rea">morluto/rea</a></code> &nbsp;&middot;&nbsp;
-<code><a href="https://github.com/prettier/prettier">prettier/prettier</a></code> &nbsp;&middot;&nbsp;
 <code><a href="https://github.com/nousresearch/hermes-agent">nousresearch/hermes-agent</a></code> &nbsp;&middot;&nbsp;
 <code><a href="https://github.com/pingdotgg/t3code">pingdotgg/t3code</a></code> &nbsp;&middot;&nbsp;
 <code><a href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></code> &nbsp;&middot;&nbsp;
-<code><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a></code> &nbsp;&middot;&nbsp;
-<code><a href="https://github.com/google-gemini/gemini-cli">google-gemini/gemini-cli</a></code>
+<code><a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a></code>
 
 <br /><br />
 

@@ -37,13 +37,14 @@ level_map = {
     "THIRD_QUARTILE": 3,
     "FOURTH_QUARTILE": 4,
 }
-weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"][-52:]
-matrix = []
-for w in weeks:
-    col = [level_map.get(d["contributionLevel"], 0) for d in w["contributionDays"]]
-    while len(col) < 7:
-        col.append(0)
-    matrix.append(col[:7])
+weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+# Flatten to individual days and keep the most recent 364 (52 cols x 7 rows),
+# ending today. This rolls daily like GitHub's graph: each new day adds a box
+# at the end and the oldest day drops off the start, instead of waiting for a
+# new week column. No padding, so there are never blank/future cells.
+days = [level_map.get(d["contributionLevel"], 0)
+        for w in weeks for d in w["contributionDays"]][-364:]
+matrix = [days[i:i + 7] for i in range(0, len(days), 7)]
 
 eyes_b64 = base64.b64encode(Path("scripts/eyes_bg.png").read_bytes()).decode("ascii")
 
@@ -54,7 +55,7 @@ gx0 = (874 - grid_w) / 2.0
 gy0 = 62.0
 
 level_styles = {
-    0: ("#090C12", "0.52", "#263142", "0.55"),
+    0: ("#0D1420", "0.82", "#3A4A63", "0.90"),
     1: ("#25446B", "0.62", "#446C9E", "0.72"),
     2: ("#4779B5", "0.72", "#72A4E0", "0.85"),
     3: ("#72A4E0", "0.82", "#B7D4F5", "0.92"),

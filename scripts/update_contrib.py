@@ -1,4 +1,5 @@
 import base64
+import datetime
 import json
 import os
 import urllib.request
@@ -7,13 +8,20 @@ from pathlib import Path
 USER = os.environ.get("GH_USER", "phon-t")
 TOKEN = os.environ["GH_TOKEN"]
 
+# Fresh start each new year: the matrix shows the current calendar year only
+# (Jan 1 - Dec 31), filling in day by day, instead of a rolling last-364-days.
+YEAR = datetime.datetime.now(datetime.timezone.utc).year
+FROM = f"{YEAR}-01-01T00:00:00Z"
+TO = f"{YEAR}-12-31T23:59:59Z"
+
 query = """
-query($login: String!) {
+query($login: String!, $from: DateTime!, $to: DateTime!) {
   user(login: $login) {
-    contributionsCollection {
+    contributionsCollection(from: $from, to: $to) {
       contributionCalendar {
         weeks {
           contributionDays {
+            date
             contributionLevel
           }
         }
@@ -24,7 +32,8 @@ query($login: String!) {
 """
 req = urllib.request.Request(
     "https://api.github.com/graphql",
-    data=json.dumps({"query": query, "variables": {"login": USER}}).encode(),
+    data=json.dumps({"query": query,
+                     "variables": {"login": USER, "from": FROM, "to": TO}}).encode(),
     headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"},
 )
 with urllib.request.urlopen(req) as resp:
@@ -38,13 +47,18 @@ level_map = {
     "FOURTH_QUARTILE": 4,
 }
 weeks = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
-# Flatten to individual days and keep the most recent 364 (52 cols x 7 rows),
-# ending today. This rolls daily like GitHub's graph: each new day adds a box
-# at the end and the oldest day drops off the start, instead of waiting for a
-# new week column. No padding, so there are never blank/future cells.
-days = [level_map.get(d["contributionLevel"], 0)
-        for w in weeks for d in w["contributionDays"]][-364:]
-matrix = [days[i:i + 7] for i in range(0, len(days), 7)]
+# One column per week of the current year, rows Sunday..Saturday. Days are
+# placed by their real date (the first/last weeks are partial); days still
+# to come stay empty and light up as the year fills in.
+matrix = []
+for w in weeks:
+    col = [0] * 7
+    for d in w["contributionDays"]:
+        day = datetime.date.fromisoformat(d["date"])
+        if day.year != YEAR:
+            continue
+        col[(day.weekday() + 1) % 7] = level_map.get(d["contributionLevel"], 0)
+    matrix.append(col)
 
 eyes_b64 = base64.b64encode(Path("scripts/eyes_bg.png").read_bytes()).decode("ascii")
 
@@ -103,7 +117,7 @@ svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 874 214" width="8
     <rect x="0" y="166" width="874" height="48" fill="url(#botFade)"/>
     <rect x="16" y="12" width="842" height="22" fill="#0B0E15" fill-opacity="0.86" stroke="#283244" stroke-width="0.9"/>
     <circle cx="28" cy="23" r="2.6" fill="#ECEEE9"/><circle cx="38" cy="23" r="2.6" fill="#72A4E0"/><circle cx="48" cy="23" r="2.6" fill="#4B5565"/>
-    <text x="64" y="27" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10" letter-spacing="1.6" fill="#D5DCE6">CONTRIBUTION MATRIX // 52 WKS — OPTICAL FEED</text>
+    <text x="64" y="27" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="10" letter-spacing="1.6" fill="#D5DCE6">CONTRIBUTION MATRIX // {YEAR} — OPTICAL FEED</text>
     <text x="846" y="27" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="9.5" letter-spacing="1.4" fill="#72A4E0">SCAN // LIVE</text>
     <g>{"".join(rects)}</g>
     <g>
